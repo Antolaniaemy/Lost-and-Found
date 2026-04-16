@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lostandfound.Pages.DocumentosPage"
+             Title="Meus Documentos"
+             BackgroundColor="#0F172A">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <!-- Formulário de upload -->
+        <Frame Grid.Row="0" Margin="10" Padding="10" BackgroundColor="#1E293B" CornerRadius="20">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Adicionar novo documento" 
+                       FontAttributes="Bold" 
+                       TextColor="#3B82F6"/>
+                <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                    <Entry Placeholder="Nome do documento (ex: BI, Passaporte, CV)"
+                           Text="{Binding NovoDocumentoNome}"
+                           BackgroundColor="Transparent"
+                           TextColor="White"
+                           Margin="15,0"/>
+                </Frame>
+                <Button Text="Selecionar Ficheiro"
+                        Command="{Binding UploadDocumentoCommand}"
+                        IsEnabled="{Binding IsUploading, Converter={StaticResource InvertedBool}}"
+                        Background="{StaticResource PrimaryGradient}"
+                        TextColor="White"
+                        CornerRadius="25"/>
+                <ActivityIndicator IsRunning="{Binding IsUploading}" 
+                                   HorizontalOptions="Center"
+                                   Color="#3B82F6"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <!-- Lista de documentos -->
+        <Label Grid.Row="1" 
+               Text="Documentos guardados" 
+               FontAttributes="Bold"
+               TextColor="#3B82F6"
+               Margin="10,10,10,5"/>
+
+        <CollectionView Grid.Row="2" 
+                        ItemsSource="{Binding Documentos}"
+                        EmptyView="Nenhum documento guardado">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <SwipeView>
+                        <SwipeView.RightItems>
+                            <!-- Editar (deslizar para a esquerda) -->
+                            <SwipeItem Text="Editar" 
+                                       BackgroundColor="#3B82F6"
+                                       Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.EditarDocumentoCommand}"
+                                       CommandParameter="{Binding .}"/>
+                            <!-- Eliminar -->
+                            <SwipeItem Text="Eliminar" 
+                                       BackgroundColor="#F43F5E"
+                                       Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RemoverDocumentoCommand}"
+                                       CommandParameter="{Binding .}"/>
+                        </SwipeView.RightItems>
+
+                        <Frame Margin="10,5" Padding="12" CornerRadius="16" BackgroundColor="#1E293B">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer 
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DownloadDocumentoCommand}"
+                                        CommandParameter="{Binding .}"/>
+                                </Grid.GestureRecognizers>
+
+                                <VerticalStackLayout>
+                                    <Label Text="{Binding Nome}" 
+                                           FontAttributes="Bold" 
+                                           TextColor="White"/>
+                                    <Label Text="{Binding Tipo, StringFormat='{0} · {1:N0} KB'}" 
+                                           FontSize="12" 
+                                           TextColor="#94A3B8"/>
+                                    <Label Text="{Binding DataUpload, StringFormat='{0:dd/MM/yyyy HH:mm}'}" 
+                                           FontSize="10" 
+                                           TextColor="#64748B"/>
+                                </VerticalStackLayout>
+
+                                <Button Grid.Column="1" 
+                                        Text="Ver"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DownloadDocumentoCommand}"
+                                        CommandParameter="{Binding .}"
+                                        Background="{StaticResource SecondaryGradient}"
+                                        TextColor="White"
+                                        VerticalOptions="Center"
+                                        CornerRadius="15"
+                                        WidthRequest="70"/>
+                            </Grid>
+                        </Frame>
+                    </SwipeView>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <ActivityIndicator Grid.RowSpan="3" 
+                           IsRunning="{Binding IsBusy}"
+                           HorizontalOptions="Center" 
+                           VerticalOptions="Center"
+                           Color="#3B82F6"/>
+
+    </Grid>
+</ContentPage>

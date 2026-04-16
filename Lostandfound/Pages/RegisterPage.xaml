@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lostandfound.Pages.RegisterPage"
+             Title="Criar Conta"
+             BackgroundColor="#0F172A">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="12">
+
+            <Label Text="Criar conta"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#3B82F6"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,20"/>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="NameEntry" 
+                       Placeholder="Nome completo"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="EmailEntry" 
+                       Placeholder="Email"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="PasswordEntry" 
+                       Placeholder="Password" 
+                       IsPassword="True"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="ConfirmPasswordEntry" 
+                       Placeholder="Confirmar Password" 
+                       IsPassword="True"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="UsernameEntry" 
+                       Placeholder="Username"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="TelefoneEntry" 
+                      Placeholder="Telefone (opcional)" 
+                      Keyboard="Telephone"
+                      BackgroundColor="Transparent"
+                      TextColor="White"
+                      Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="AgeEntry" 
+                       Placeholder="Idade" 
+                       Keyboard="Numeric"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Picker x:Name="GenderPicker" 
+                    Title="Género"
+                    TitleColor="#94A3B8"
+                    BackgroundColor="#334155"
+                    TextColor="White">
+                <Picker.Items>
+                    <x:String>F</x:String>
+                    <x:String>M</x:String>
+                    <x:String>Outro</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button Text="REGISTAR"
+                    Clicked="OnRegisterClicked"
+                    Background="{StaticResource PrimaryGradient}"
+                    TextColor="White"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    Margin="0,15,0,0"/>
+
+            <Label x:Name="ResultLabel"
+                   TextColor="#F43F5E"
+                   HorizontalOptions="Center"
+                   FontSize="12"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

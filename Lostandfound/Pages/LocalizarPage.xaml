@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Lostandfound.Models"
+             x:Class="Lostandfound.Pages.LocalizarPage"
+             Title="Localizar Dispositivos"
+             BackgroundColor="#0F172A"
+             NavigationPage.HasBackButton="True">
+
+    <Grid RowDefinitions="Auto,*">
+        <Button Text="🔄 ATUALIZAR RSSI" 
+                Command="{Binding RefreshCommand}"
+                Margin="10"
+                Background="{StaticResource NeonBlueGradient}"
+                TextColor="White"
+                BorderColor="#00D4FF"
+                BorderWidth="2"
+                CornerRadius="25"/>
+
+        <CollectionView Grid.Row="1" 
+                        ItemsSource="{Binding Dispositivos}"
+                        EmptyView="Nenhum dispositivo conectado">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:DispositivoLocalizarModel">
+                    <Frame Margin="10,5" Padding="10" CornerRadius="16"
+                           BackgroundColor="{Binding Cor, StringFormat='{0}20'}">
+                        <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="*,Auto">
+                            <Label Grid.Row="0" Grid.Column="0" 
+                                   Text="{Binding Nome}" 
+                                   FontSize="16" FontAttributes="Bold"
+                                   TextColor="White"/>
+                            <Label Grid.Row="0" Grid.Column="1" 
+                                   Text="{Binding Rssi, StringFormat='{0} dBm'}" 
+                                   FontSize="14" TextColor="#00D4FF"
+                                   FontAttributes="Bold"/>
+                            <Label Grid.Row="1" Grid.ColumnSpan="2" 
+                                   Text="{Binding MacAddress}" 
+                                   FontSize="12" TextColor="#94A3B8"/>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

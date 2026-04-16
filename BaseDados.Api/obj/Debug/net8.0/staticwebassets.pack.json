@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\FDAC\\Videos\\BD_Lost Found\\BaseDados.Api\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BaseDados.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BaseDados.Api.props",
+      "PackagePath": "build\\BaseDados.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BaseDados.Api.props",
+      "PackagePath": "buildMultiTargeting\\BaseDados.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BaseDados.Api.props",
+      "PackagePath": "buildTransitive\\BaseDados.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lostandfound.Pages.HomePage"
+             Title="Início"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#0F172A">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- Cabeçalho -->
+        <Frame Grid.Row="0" 
+               CornerRadius="30" 
+               BackgroundColor="#1E293B"
+               Padding="20"
+               Margin="24,10,24,20">
+            <VerticalStackLayout Spacing="8">
+                <Image Source="logo.png" 
+                       HeightRequest="80" 
+                       HorizontalOptions="Center"/>
+                <Label Text="{Binding WelcomeMessage}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="#00D4FF"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <!-- Botões principais centralizados verticalmente -->
+        <VerticalStackLayout Grid.Row="1" 
+                             Spacing="15"
+                             VerticalOptions="Center"
+                             Margin="24,0">
+
+            <Button Text="📱 GERIR DISPOSITIVOS"
+                    Command="{Binding GoToDispositivosCommand}"
+                    Background="{StaticResource NeonBlueGradient}"
+                    TextColor="White"
+                    BorderColor="#00D4FF"
+                    BorderWidth="2"
+                    CornerRadius="25"
+                    HeightRequest="50"/>
+
+            <Button Text="📇 GERIR CARTÕES E DOCUMENTOS"
+                    Command="{Binding GoToCartoesCommand}"
+                    Background="{StaticResource NeonCyanGradient}"
+                    TextColor="White"
+                    BorderColor="#00FFD4"
+                    BorderWidth="2"
+                    CornerRadius="25"
+                    HeightRequest="50"/>
+        </VerticalStackLayout>
+
+        <!-- Botão Sair no fim -->
+        <Button Grid.Row="2" 
+                Text="🚪 SAIR"
+                Command="{Binding LogoutCommand}"
+                Background="{StaticResource DangerGradient}"
+                TextColor="White"
+                BorderColor="#F43F5E"
+                BorderWidth="2"
+                CornerRadius="25"
+                HeightRequest="50"
+                HorizontalOptions="Center"
+                Margin="24,0,24,30"/>
+
+    </Grid>
+</ContentPage>

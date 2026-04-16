@@ -1,0 +1,467 @@
+@{
+    Layout = null;
+    var isActive = ViewBag.IsActive ?? false;
+    var title = ViewBag.Title ?? "Lost & Found";
+    var message = ViewBag.Message ?? "";
+    var dono = ViewBag.Dono as BaseDados.Api.Models.User;
+    var documentos = ViewBag.Documentos as List<BaseDados.Api.Models.Documento>;
+    var expiraEm = ViewBag.ExpiraEm as DateTime?;
+    
+    // URL do logo
+    var logoUrl = "/images/logo.png";
+}
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@title - Lost & Found</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .card {
+            max-width: 500px;
+            width: 100%;
+            background: #1E293B;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 1px solid #334155;
+        }
+        
+        .card-header {
+            background: linear-gradient(135deg, #3B82F6, #2563EB);
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .card-header .logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+            border-radius: 50%;
+            background: white;
+            padding: 10px;
+        }
+        
+        .card-header h1 {
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .card-header p {
+            color: #E0E7FF;
+            font-size: 14px;
+        }
+        
+        .card-body {
+            padding: 24px;
+        }
+        
+        .status {
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .status-active {
+            background: #064E3B;
+            border-left: 4px solid #10B981;
+        }
+        
+        .status-inactive {
+            background: #450A0A;
+            border-left: 4px solid #F43F5E;
+        }
+        
+        .status .status-icon {
+            font-size: 48px;
+            margin-bottom: 8px;
+        }
+        
+        .status .status-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .status-active .status-title {
+            color: #10B981;
+        }
+        
+        .status-inactive .status-title {
+            color: #F43F5E;
+        }
+        
+        .status .status-message {
+            font-size: 14px;
+            color: #94A3B8;
+        }
+        
+        .timer {
+            background: #0F172A;
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .timer-label {
+            font-size: 12px;
+            color: #94A3B8;
+            margin-bottom: 4px;
+        }
+        
+        .timer-value {
+            font-size: 20px;
+            font-weight: 700;
+            color: #3B82F6;
+        }
+        
+        .dono-info {
+            background: #0F172A;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .dono-info h3 {
+            font-size: 16px;
+            color: #3B82F6;
+            margin-bottom: 12px;
+        }
+        
+        .dono-info .field {
+            margin-bottom: 10px;
+        }
+        
+        .dono-info .field-label {
+            font-size: 12px;
+            color: #64748B;
+            margin-bottom: 2px;
+        }
+        
+        .dono-info .field-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+        }
+        
+        .telefone-link {
+            color: #00FFD4;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        
+        .telefone-link:hover {
+            text-decoration: underline;
+        }
+        
+        .botoes-telefone {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        
+        .btn-telefone {
+            background: #3B82F6;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-telefone:hover {
+            background: #2563EB;
+        }
+        
+        .documentos {
+            margin-top: 20px;
+        }
+        
+        .documentos h3 {
+            font-size: 16px;
+            color: #3B82F6;
+            margin-bottom: 12px;
+        }
+        
+        .documento-item {
+            background: #0F172A;
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .documento-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .documento-icon {
+            font-size: 24px;
+        }
+        
+        .documento-name {
+            font-weight: 600;
+            color: white;
+        }
+        
+        .documento-size {
+            font-size: 11px;
+            color: #64748B;
+        }
+        
+        .documento-btn {
+            background: #3B82F6;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        
+        .documento-btn:hover {
+            background: #2563EB;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #334155;
+            font-size: 12px;
+            color: #64748B;
+        }
+        
+        .btn-voltar {
+            background: transparent;
+            border: 1px solid #3B82F6;
+            color: #3B82F6;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 16px;
+            width: 100%;
+        }
+        
+        .btn-voltar:hover {
+            background: #3B82F6;
+            color: white;
+        }
+        
+        @@keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .card {
+            animation: fadeIn 0.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <!-- 👇 LOGO DA APLICAÇÃO (onde ficava o emoji de documento) -->
+            <img src="@logoUrl" alt="Lost & Found" class="logo" onerror="this.style.display='none'; this.parentElement.innerHTML = '<div style=\'font-size:48px\'>🔖</div>' + this.parentElement.innerHTML;">
+            <h1>Lost &amp; Found</h1>
+            <p>Identificação de objeto perdido</p>
+        </div>
+        
+        <div class="card-body">
+            @if (isActive)
+            {
+                <!-- 👇 CADEADO ABERTO (onde ficava o ✅) -->
+                <div class="status status-active">
+                    <div class="status-icon">🔓</div>
+                    <div class="status-title">Documentos disponíveis</div>
+                    <div class="status-message">O dono autorizou a visualização</div>
+                </div>
+                
+                if (expiraEm.HasValue)
+                {
+                    <div class="timer">
+                        <div class="timer-label">Disponíveis até</div>
+                        <div class="timer-value" id="timer">@expiraEm.Value.ToString("HH:mm:ss")</div>
+                    </div>
+                }
+                
+                <div class="dono-info">
+                    <h3>📋 Informações do dono</h3>
+                    <div class="field">
+                        <div class="field-label">👤 Nome</div>
+                        <div class="field-value">@(dono?.FullName ?? "Não disponível")</div>
+                    </div>
+                    <div class="field">
+                        <div class="field-label">✉️ Email</div>
+                        <div class="field-value">@(dono?.Email ?? "Não disponível")</div>
+                    </div>
+                    
+                    <div class="field">
+                        <div class="field-label">📞 Telefone</div>
+                        <div class="field-value">
+                            @if (!string.IsNullOrEmpty(ViewBag.Telefone?.ToString()))
+                            {
+                                <div>
+                                    <a href="tel:@ViewBag.Telefone" class="telefone-link">@ViewBag.Telefone</a>
+                                    <div class="botoes-telefone">
+                                        <a href="tel:@ViewBag.Telefone" class="btn-telefone">📞 Ligar</a>
+                                        <a href="sms:@ViewBag.Telefone" class="btn-telefone">✉️ SMS</a>
+                                        <a href="https://wa.me/@ViewBag.Telefone?.ToString().Replace("+", "").Replace(" ", "")" target="_blank" class="btn-telefone" style="background:#25D366;">💬 WhatsApp</a>
+                                    </div>
+                                </div>
+                            }
+                            else
+                            {
+                                <span style="color: #F43F5E;">Não disponível</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+                
+                if (documentos != null && documentos.Any())
+                {
+                    <div class="documentos">
+                        <h3>📄 Documentos do dono</h3>
+                        @foreach (var doc in documentos)
+                        {
+                            var docUrl = $"/api/documento/download/{doc.Id}";
+                            <div class="documento-item">
+                                <div class="documento-info">
+                                    <div class="documento-icon">
+                                        @if (doc.Tipo == "pdf") { <span>📕</span> }
+                                        else if (doc.Tipo == "jpg" || doc.Tipo == "jpeg") { <span>🖼️</span> }
+                                        else if (doc.Tipo == "png") { <span>🖼️</span> }
+                                        else { <span>📄</span> }
+                                    </div>
+                                    <div>
+                                        <div class="documento-name">@doc.Nome</div>
+                                        <div class="documento-size">@(doc.Tamanho / 1024) KB · @doc.Tipo</div>
+                                    </div>
+                                </div>
+                                <button class="documento-btn" onclick="window.open('@docUrl', '_blank')">Ver</button>
+                            </div>
+                        }
+                    </div>
+                }
+            }
+            else
+            {
+                <!-- 👇 CADEADO FECHADO (permanece igual) -->
+                <div class="status status-inactive">
+                    <div class="status-icon">🔒</div>
+                    <div class="status-title">Documentos não disponíveis</div>
+                    <div class="status-message">@message</div>
+                </div>
+                
+                <div class="dono-info">
+                    <h3>📋 Informações do dono</h3>
+                    <div class="field">
+                        <div class="field-label">👤 Nome</div>
+                        <div class="field-value">@(ViewBag.Nome ?? "Não disponível")</div>
+                    </div>
+                    
+                    <div class="field">
+                        <div class="field-label">📞 Telefone</div>
+                        <div class="field-value">
+                            @if (!string.IsNullOrEmpty(ViewBag.Telefone?.ToString()))
+                            {
+                                <div>
+                                    <a href="tel:@ViewBag.Telefone" class="telefone-link">@ViewBag.Telefone</a>
+                                    <div class="botoes-telefone">
+                                        <a href="tel:@ViewBag.Telefone" class="btn-telefone">📞 Ligar</a>
+                                        <a href="sms:@ViewBag.Telefone" class="btn-telefone">✉️ SMS</a>
+                                        <a href="https://wa.me/@ViewBag.Telefone?.ToString().Replace("+", "").Replace(" ", "")" target="_blank" class="btn-telefone" style="background:#25D366;">💬 WhatsApp</a>
+                                    </div>
+                                </div>
+                            }
+                            else
+                            {
+                                <span style="color: #F43F5E;">Não disponível</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; padding: 20px;">
+                    <p style="color: #94A3B8; font-size: 14px;">
+                        O dono deste objeto precisa habilitar a visualização<br>
+                        dos documentos através da aplicação Lost &amp; Found.
+                    </p>
+                    <p style="color: #64748B; font-size: 12px; margin-top: 12px;">
+                        Apenas visível quando o dono ativar temporariamente.
+                    </p>
+                </div>
+            }
+            
+            <button class="btn-voltar" onclick="history.back()">Voltar</button>
+        </div>
+        
+        <div class="footer">
+            Lost &amp; Found · Proteja os seus objetos
+        </div>
+    </div>
+    
+    <script>
+        var timerElement = document.getElementById('timer');
+        if (timerElement) {
+            var expiraEm = new Date();
+            expiraEm.setMinutes(expiraEm.getMinutes() + 2);
+            
+            function atualizarTimer() {
+                var agora = new Date();
+                var diff = expiraEm - agora;
+                
+                if (diff <= 0) {
+                    timerElement.innerHTML = "Expirado";
+                    return;
+                }
+                
+                var minutos = Math.floor(diff / 60000);
+                var segundos = Math.floor((diff % 60000) / 1000);
+                
+                timerElement.innerHTML = String(minutos).padStart(2, '0') + ':' + String(segundos).padStart(2, '0');
+            }
+            
+            atualizarTimer();
+            setInterval(atualizarTimer, 1000);
+        }
+    </script>
+</body>
+</html>

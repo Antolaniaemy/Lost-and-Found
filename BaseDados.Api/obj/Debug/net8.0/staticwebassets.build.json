@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "4dsuwAxKgqKkVoZmqSEfCcthr3E0bOL4iRebynr6kwc=",
+  "Source": "BaseDados.Api",
+  "BasePath": "_content/BaseDados.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BaseDados.Api\\wwwroot",
+      "Source": "BaseDados.Api",
+      "ContentRoot": "C:\\Users\\FDAC\\Videos\\BD_Lost Found\\BaseDados.Api\\wwwroot\\",
+      "BasePath": "_content/BaseDados.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\FDAC\\Videos\\BD_Lost Found\\BaseDados.Api\\wwwroot\\images\\logo.png",
+      "SourceId": "BaseDados.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\FDAC\\Videos\\BD_Lost Found\\BaseDados.Api\\wwwroot\\",
+      "BasePath": "_content/BaseDados.Api",
+      "RelativePath": "images/logo.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\logo.png"
+    }
+  ]
+}

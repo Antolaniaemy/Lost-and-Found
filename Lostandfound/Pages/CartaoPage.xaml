@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lostandfound.Pages.CartaoPage"
+             Title="Cartões e Documentos"
+             BackgroundColor="#0F172A"
+             NavigationPage.HasBackButton="True">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- Secção do Cartão -->
+            <Label Text="CARTÃO NFC"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#00D4FF"
+                   HorizontalOptions="Center"
+                   Margin="0,10"/>
+
+            <Frame CornerRadius="25" 
+                   Background="{StaticResource NeonBlueGradient}"
+                   Padding="20"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+                    <Label Text="🔖 CARTÃO DE IDENTIFICAÇÃO"
+                           FontSize="14"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="{Binding LinkPerfil, StringFormat='ID: {0}'}"
+                           FontSize="12"
+                           TextColor="#E0E7FF"
+                           LineBreakMode="CharacterWrap"
+                           HorizontalOptions="Center"/>
+
+                    <BoxView HeightRequest="1" BackgroundColor="White" Opacity="0.3"/>
+
+                    <Label Text="Aproxime o cartão do telefone"
+                           FontSize="12"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="📱 GRAVAR NO CARTÃO NFC"
+                    Command="{Binding GravarNoCartaoCommand}"
+                    Background="{StaticResource NeonBlueGradient}"
+                    TextColor="White"
+                    BorderColor="#00D4FF"
+                    BorderWidth="2"
+                    CornerRadius="25"/>
+
+            <!-- Secção de habilitação -->
+            <Label Text="🔓 VISIBILIDADE"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#00D4FF"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,10"/>
+
+            <Frame CornerRadius="20" 
+                   BackgroundColor="#1E293B"
+                   Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Quando ativar, quem ler o cartão verá os seus documentos por 2 minutos"
+                           FontSize="12"
+                           TextColor="#94A3B8"
+                           HorizontalOptions="Center"/>
+
+                    <Button Text="✅ HABILITAR AGORA"
+                            Command="{Binding HabilitarDocumentosCommand}"
+                            Background="{StaticResource SuccessGradient}"
+                            TextColor="White"
+                            BorderColor="#10B981"
+                            BorderWidth="2"
+                            CornerRadius="25"
+                            HeightRequest="45"/>
+
+                    <Label Text="{Binding TempoRestante}"
+                           IsVisible="{Binding DocumentosHabilitados}"
+                           TextColor="#10B981"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+            <!-- Secção de Telefone -->
+            <Label Text="📞 MEU TELEFONE"
+       FontSize="18"
+       FontAttributes="Bold"
+       TextColor="#00D4FF"
+       HorizontalOptions="Center"
+       Margin="0,20,0,10"/>
+
+            <Frame CornerRadius="16" BackgroundColor="#1E293B" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Número que aparecerá na página do cartão"
+               FontSize="12"
+               TextColor="#94A3B8"
+               HorizontalOptions="Center"/>
+
+                    <Entry Text="{Binding Telefone}" 
+               Placeholder="Digite o seu número de telefone"
+               Keyboard="Telephone"
+               BackgroundColor="#334155"
+               TextColor="White"
+               Margin="0"/>
+
+                    <Button Text="💾 GUARDAR"
+                Command="{Binding GuardarTelefoneCommand}"
+                Background="{StaticResource NeonCyanGradient}"
+                TextColor="White"
+                CornerRadius="25"
+                HeightRequest="45"/>
+                </VerticalStackLayout>
+            </Frame>
+            <!-- Secção de Documentos -->
+            <Label Text="📄 MEUS DOCUMENTOS"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#00D4FF"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,10"/>
+
+            <Button Text="➕ ADICIONAR DOCUMENTO"
+                    Command="{Binding GoToDocumentosCommand}"
+                    Background="{StaticResource NeonCyanGradient}"
+                    TextColor="White"
+                    BorderColor="#00FFD4"
+                    BorderWidth="2"
+                    CornerRadius="25"/>
+
+            <Frame CornerRadius="16" BackgroundColor="#1E293B" Padding="10">
+                <CollectionView ItemsSource="{Binding Documentos}"
+                                HeightRequest="200">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <SwipeView>
+                                <SwipeView.RightItems>
+                                    <SwipeItem Text="Eliminar" 
+                                               BackgroundColor="#F43F5E"
+                                               Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RemoverDocumentoCommand}"
+                                               CommandParameter="{Binding .}"/>
+                                </SwipeView.RightItems>
+                                <Frame Margin="5" Padding="10" CornerRadius="12" BackgroundColor="#334155">
+                                    <Grid ColumnDefinitions="*,Auto">
+                                        <VerticalStackLayout>
+                                            <Label Text="{Binding Nome}" 
+                                                   FontAttributes="Bold" 
+                                                   TextColor="White"/>
+                                            <Label Text="{Binding Tipo, StringFormat='{0} · {1:N0} KB'}" 
+                                                   FontSize="10" 
+                                                   TextColor="#94A3B8"/>
+                                        </VerticalStackLayout>
+                                        <Button Grid.Column="1" 
+                                                Text="Ver"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DownloadDocumentoCommand}"
+                                                CommandParameter="{Binding .}"
+                                                Background="{StaticResource NeonBlueGradient}"
+                                                TextColor="White"
+                                                CornerRadius="15"
+                                                WidthRequest="60"/>
+                                    </Grid>
+                                </Frame>
+                              
+                            </SwipeView>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </Frame>
+
+            <Button Text="🔙 VOLTAR"
+                    Command="{Binding GoBackCommand}"
+                    BackgroundColor="Transparent"
+                    TextColor="#94A3B8"
+                    BorderColor="#334155"
+                    BorderWidth="2"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    Margin="0,20,0,0"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

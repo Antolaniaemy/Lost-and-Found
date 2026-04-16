@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:pages="clr-namespace:Lostandfound.Pages"
+       x:Class="Lostandfound.AppShell"
+       FlyoutBehavior="Disabled"
+       Title="Lost &amp; Found"
+       BackgroundColor="#0F172A">
+
+    <!-- Rotas principais - NÃO usar ShellContent aninhado -->
+    <ShellContent Route="LoginPage" ContentTemplate="{DataTemplate pages:LoginPage}" />
+    <ShellContent Route="RegisterPage" ContentTemplate="{DataTemplate pages:RegisterPage}" />
+    <ShellContent Route="HomePage" ContentTemplate="{DataTemplate pages:HomePage}" />
+    <ShellContent Route="DispositivosPage" ContentTemplate="{DataTemplate pages:DispositivosPage}" />
+
+    <!-- Rotas secundárias - para navegação com seta -->
+    <ShellContent Route="DispositivosListPage" ContentTemplate="{DataTemplate pages:DispositivosListPage}" />
+    <ShellContent Route="ConexoesPage" ContentTemplate="{DataTemplate pages:ConexoesPage}" />
+    <ShellContent Route="EditarDispositivosPage" ContentTemplate="{DataTemplate pages:EditarDispositivosPage}" />
+    <ShellContent Route="LocalizarPage" ContentTemplate="{DataTemplate pages:LocalizarPage}" />
+    <ShellContent Route="CartaoPage" ContentTemplate="{DataTemplate pages:CartaoPage}" />
+    <ShellContent Route="DocumentosPage" ContentTemplate="{DataTemplate pages:DocumentosPage}" />
+
+</Shell>

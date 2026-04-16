@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lostandfound.Pages.LoginPage"
+             Title=""
+             BackgroundColor="#0F172A"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25" VerticalOptions="Center">
+
+            <!-- Logo -->
+            <Frame CornerRadius="40" 
+                   BackgroundColor="#1E293B" 
+                   Padding="25"
+                   Margin="0,0,0,30">
+                <VerticalStackLayout>
+                    <Image Source="logo.png" 
+                           HeightRequest="80" 
+                           HorizontalOptions="Center"/>
+                    <Label Text="Lost &amp; Found"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#00D4FF"
+                           HorizontalOptions="Center"
+                           Margin="0,15,0,5"/>
+                    <Label Text="Proteja os seus objetos"
+                           FontSize="14"
+                           TextColor="#94A3B8"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Campos de entrada -->
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="EmailEntry"
+                       Placeholder="Email"
+                       PlaceholderColor="#94A3B8"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <Frame CornerRadius="12" BackgroundColor="#334155" Padding="0">
+                <Entry x:Name="PasswordEntry"
+                       Placeholder="Password"
+                       IsPassword="True"
+                       PlaceholderColor="#94A3B8"
+                       BackgroundColor="Transparent"
+                       TextColor="White"
+                       Margin="15,0"/>
+            </Frame>
+
+            <!-- Botão Entrar -->
+            <Button Text="ENTRAR"
+                    Clicked="OnLoginClicked"
+                    Background="{StaticResource NeonBlueGradient}"
+                    TextColor="White"
+                    BorderColor="#00D4FF"
+                    BorderWidth="2"
+                    CornerRadius="25"
+                    HeightRequest="50"/>
+
+            <!-- Botão Criar conta -->
+            <Button Text="Criar nova conta"
+                    Clicked="OnGoToRegisterClicked"
+                    Background="Transparent"
+                    TextColor="#00D4FF"
+                    FontSize="14"
+                    HeightRequest="40"/>
+
+            <!-- Mensagem de erro -->
+            <Label x:Name="ResultLabel"
+                   TextColor="#F43F5E"
+                   HorizontalOptions="Center"
+                   FontSize="12"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

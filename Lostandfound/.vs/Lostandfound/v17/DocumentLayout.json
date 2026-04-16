@@ -1,0 +1,1587 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\ble\\bleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\ble\\bleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\nfcserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\nfcserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\reconexaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\reconexaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\editardispositivosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\editardispositivosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\dispositivoslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\dispositivoslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\editardispositivospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\editardispositivospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\dispositivopareadomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\dispositivopareadomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\dispositivoblemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\dispositivoblemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\cartoesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\cartoesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\cartaopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\cartaopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\lostandfound.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:lostandfound.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\documentospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\documentospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\cartaopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\cartaopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\documentosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\documentosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\editardispositivospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\editardispositivospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\messages\\devicestatuschangedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:messages\\devicestatuschangedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\converters\\booltostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:converters\\booltostringconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\converters\\invertedboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:converters\\invertedboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\androidmanifest.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\androidmanifest.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Aapt2.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\conexoesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\conexoesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\converters\\gradientbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:converters\\gradientbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\converters\\valueconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:converters\\valueconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\dispositivosmenuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\dispositivosmenuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\dispositivospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\dispositivospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\dispositivoslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\dispositivoslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\localizarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\localizarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\conexoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\conexoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\documentospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\documentospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\dummychamadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\dummychamadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\dispositivospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\dispositivospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\documentomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\documentomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\ble\\ibleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\ble\\ibleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\tokenhabilitacaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\tokenhabilitacaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\nfcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\nfcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\infcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\infcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\dispositivolocalizarmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\dispositivolocalizarmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\alarmerssiserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\alarmerssiserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\dummynfcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\dummynfcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\bluetoothmonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\bluetoothmonitorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\cartaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\cartaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\chamadaserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\chamadaserviceandroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\ichamadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\ichamadaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\viewmodels\\localizarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:viewmodels\\localizarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\localizarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\localizarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\dummyalarmeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\dummyalarmeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\ialarmerssiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\ialarmerssiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\ios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\ios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\platforms\\ios\\alarmeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:platforms\\ios\\alarmeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\dispositivoslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\dispositivoslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\conexoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\conexoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\eventoconexaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\eventoconexaomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\Desktop\\Lostandfound\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\AppData\\Local\\Temp\\.vsdbgsrc\\608bf67df42a26cc78d0204872ea0ae96e8ee7eb39f563b6157ecb20b550abda\\ExceptionHelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\dispositivostateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\dispositivostateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Common.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\services\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:services\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\permissions\\bluetoothpermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:permissions\\bluetoothpermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\permissions\\blepermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:permissions\\blepermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Resource.Designer.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\registerpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\registerpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\dispositivospage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\dispositivospage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\cartaopage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\cartaopage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\homepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\homepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|c:\\users\\fdac\\desktop\\lostandfound\\pages\\loginpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{174D1658-76C5-4294-BE8F-4BD80432A93E}|Lostandfound.csproj|solutionrelative:pages\\loginpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BleService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BLE\\BleService.cs",
+              "RelativeDocumentMoniker": "Services\\BLE\\BleService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BLE\\BleService.cs",
+              "RelativeToolTip": "Services\\BLE\\BleService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIAzwFUCAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:00:02.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:04:01.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAqwKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:11:21.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\ApiService.cs",
+              "RelativeToolTip": "Services\\ApiService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:16:15.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwDUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:49:51.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NfcServiceAndroid.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\NfcServiceAndroid.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\NfcServiceAndroid.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\NfcServiceAndroid.cs",
+              "RelativeToolTip": "Platforms\\Android\\NfcServiceAndroid.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T19:47:47.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditarDispositivosViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\EditarDispositivosViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EditarDispositivosViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\EditarDispositivosViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EditarDispositivosViewModel.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAqwE8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:56:33.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReconexaoService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\ReconexaoService.cs",
+              "RelativeDocumentMoniker": "Services\\ReconexaoService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\ReconexaoService.cs",
+              "RelativeToolTip": "Services\\ReconexaoService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:41:48.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DispositivosListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DispositivosListViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DispositivosListViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DispositivosListViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DispositivosListViewModel.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAYwAwBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:55:27.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditarDispositivosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\EditarDispositivosPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditarDispositivosPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\EditarDispositivosPage.xaml",
+              "RelativeToolTip": "Pages\\EditarDispositivosPage.xaml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAkwIYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T19:40:08.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DispositivoBleModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoBleModel.cs",
+              "RelativeDocumentMoniker": "Models\\DispositivoBleModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoBleModel.cs",
+              "RelativeToolTip": "Models\\DispositivoBleModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:15:07.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DispositivoPareadoModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoPareadoModel.cs",
+              "RelativeDocumentMoniker": "Models\\DispositivoPareadoModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoPareadoModel.cs",
+              "RelativeToolTip": "Models\\DispositivoPareadoModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:54:58.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartoesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\CartoesViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CartoesViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\CartoesViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CartoesViewModel.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwG8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:18:53.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartaoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CartaoPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml",
+              "RelativeToolTip": "Pages\\CartaoPage.xaml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAUwHMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:45:01.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "Pages\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:53:17.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "Pages\\RegisterPage.xaml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAkwGcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:54:24.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Lostandfound.csproj",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Lostandfound.csproj",
+              "RelativeDocumentMoniker": "Lostandfound.csproj",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Lostandfound.csproj",
+              "RelativeToolTip": "Lostandfound.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwv3kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T15:38:09.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DocumentosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DocumentosPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\DocumentosPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DocumentosPage.xaml",
+              "RelativeToolTip": "Pages\\DocumentosPage.xaml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-28T17:57:37.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T15:04:43.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartaoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CartaoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CartaoPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:41:00.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DocumentosViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DocumentosViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DocumentosViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DocumentosViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DocumentosViewModel.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAUwCgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:55:06.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditarDispositivosPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\EditarDispositivosPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditarDispositivosPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\EditarDispositivosPage.xaml.cs",
+              "RelativeToolTip": "Pages\\EditarDispositivosPage.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:40:33.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeviceStatusChangedMessage.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Messages\\DeviceStatusChangedMessage.cs",
+              "RelativeDocumentMoniker": "Messages\\DeviceStatusChangedMessage.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Messages\\DeviceStatusChangedMessage.cs",
+              "RelativeToolTip": "Messages\\DeviceStatusChangedMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:16:03.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BoolToStringConverter.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\BoolToStringConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\BoolToStringConverter.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\BoolToStringConverter.cs",
+              "RelativeToolTip": "Converters\\BoolToStringConverter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA6wBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:45:09.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InvertedBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\InvertedBoolConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\InvertedBoolConverter.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\InvertedBoolConverter.cs",
+              "RelativeToolTip": "Converters\\InvertedBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T19:51:53.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BoolToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\BoolToColorConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\BoolToColorConverter.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\BoolToColorConverter.cs",
+              "RelativeToolTip": "Converters\\BoolToColorConverter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA6wBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T21:58:50.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-04-07T14:29:12.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Xamarin.Android.Aapt2.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Aapt2.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Aapt2.targets",
+              "ViewState": "AgIAAMoAAAAAAAAAAAD4v9oAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-14T22:13:50.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Microsoft.Maui.Resizetizer.After.targets",
+              "DocumentMoniker": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ToolTip": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsDAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-14T22:21:17.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConexoesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\ConexoesViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ConexoesViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\ConexoesViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ConexoesViewModel.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAcwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:56:04.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml.cs",
+              "RelativeToolTip": "Pages\\HomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:54:58.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:18:46.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GradientButton.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\GradientButton.cs",
+              "RelativeDocumentMoniker": "Converters\\GradientButton.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\GradientButton.cs",
+              "RelativeToolTip": "Converters\\GradientButton.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:45:00.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ValueConverters.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\ValueConverters.cs",
+              "RelativeDocumentMoniker": "Converters\\ValueConverters.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Converters\\ValueConverters.cs",
+              "RelativeToolTip": "Converters\\ValueConverters.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAswEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:03:43.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Pages\\HomePage.xaml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwEMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:44:41.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DispositivosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\DispositivosPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml",
+              "RelativeToolTip": "Pages\\DispositivosPage.xaml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:44:44.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DispositivosMenuViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DispositivosMenuViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DispositivosMenuViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\DispositivosMenuViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DispositivosMenuViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:18:50.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DispositivosListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosListPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\DispositivosListPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosListPage.xaml",
+              "RelativeToolTip": "Pages\\DispositivosListPage.xaml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwFgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T19:35:09.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T15:11:03.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ConexoesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\ConexoesPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ConexoesPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\ConexoesPage.xaml",
+              "RelativeToolTip": "Pages\\ConexoesPage.xaml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwEEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T19:38:19.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LocalizarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LocalizarPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LocalizarPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LocalizarPage.xaml",
+              "RelativeToolTip": "Pages\\LocalizarPage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwCwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-21T18:36:18.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DocumentosPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DocumentosPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\DocumentosPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DocumentosPage.xaml.cs",
+              "RelativeToolTip": "Pages\\DocumentosPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:57:55.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DummyChamadaService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyChamadaService.cs",
+              "RelativeDocumentMoniker": "Services\\DummyChamadaService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyChamadaService.cs",
+              "RelativeToolTip": "Services\\DummyChamadaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T14:33:57.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DispositivosPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\DispositivosPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml.cs",
+              "RelativeToolTip": "Pages\\DispositivosPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:39:43.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:02:48.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "Pages\\LoginPage.xaml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwE8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:45:14.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:18:42.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DocumentoModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DocumentoModel.cs",
+              "RelativeDocumentMoniker": "Models\\DocumentoModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DocumentoModel.cs",
+              "RelativeToolTip": "Models\\DocumentoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:14:32.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\BasePage.cs",
+              "RelativeDocumentMoniker": "Pages\\BasePage.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\BasePage.cs",
+              "RelativeToolTip": "Pages\\BasePage.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T15:18:06.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:13:15.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IBleService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BLE\\IBleService.cs",
+              "RelativeDocumentMoniker": "Services\\BLE\\IBleService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BLE\\IBleService.cs",
+              "RelativeToolTip": "Services\\BLE\\IBleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:59:52.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TokenHabilitacaoModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\TokenHabilitacaoModel.cs",
+              "RelativeDocumentMoniker": "Models\\TokenHabilitacaoModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\TokenHabilitacaoModel.cs",
+              "RelativeToolTip": "Models\\TokenHabilitacaoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:53:07.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "NfcService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\NfcService.cs",
+              "RelativeDocumentMoniker": "Services\\NfcService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\NfcService.cs",
+              "RelativeToolTip": "Services\\NfcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T19:22:32.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "INfcService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\INfcService.cs",
+              "RelativeDocumentMoniker": "Services\\INfcService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\INfcService.cs",
+              "RelativeToolTip": "Services\\INfcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T19:46:56.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DispositivoLocalizarModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoLocalizarModel.cs",
+              "RelativeDocumentMoniker": "Models\\DispositivoLocalizarModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\DispositivoLocalizarModel.cs",
+              "RelativeToolTip": "Models\\DispositivoLocalizarModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T18:34:21.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AlarmeRssiServiceAndroid.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\AlarmeRssiServiceAndroid.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\AlarmeRssiServiceAndroid.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\AlarmeRssiServiceAndroid.cs",
+              "RelativeToolTip": "Platforms\\Android\\AlarmeRssiServiceAndroid.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA6wDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:32:36.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DummyNfcService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyNfcService.cs",
+              "RelativeDocumentMoniker": "Services\\DummyNfcService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyNfcService.cs",
+              "RelativeToolTip": "Services\\DummyNfcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T19:59:36.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BluetoothMonitorService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BluetoothMonitorService.cs",
+              "RelativeDocumentMoniker": "Services\\BluetoothMonitorService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\BluetoothMonitorService.cs",
+              "RelativeToolTip": "Services\\BluetoothMonitorService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:27:33.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:42:35.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CartaoModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\CartaoModel.cs",
+              "RelativeDocumentMoniker": "Models\\CartaoModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\CartaoModel.cs",
+              "RelativeToolTip": "Models\\CartaoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:14:47.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "PermissionService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\PermissionService.cs",
+              "RelativeDocumentMoniker": "Services\\PermissionService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\PermissionService.cs",
+              "RelativeToolTip": "Services\\PermissionService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T17:19:02.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChamadaServiceAndroid.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\ChamadaServiceAndroid.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\ChamadaServiceAndroid.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\ChamadaServiceAndroid.cs",
+              "RelativeToolTip": "Platforms\\Android\\ChamadaServiceAndroid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T14:12:32.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\FDAC\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\FDAC\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\communitytoolkit.maui\\8.0.1\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-26T14:58:46.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IChamadaService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IChamadaService.cs",
+              "RelativeDocumentMoniker": "Services\\IChamadaService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IChamadaService.cs",
+              "RelativeToolTip": "Services\\IChamadaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T14:11:49.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LocalizarViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\LocalizarViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LocalizarViewModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\ViewModels\\LocalizarViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LocalizarViewModel.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAiwF0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T18:35:28.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "LocalizarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LocalizarPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\LocalizarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LocalizarPage.xaml.cs",
+              "RelativeToolTip": "Pages\\LocalizarPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T18:37:45.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IAlarmeRssiService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IAlarmeRssiService.cs",
+              "RelativeDocumentMoniker": "Services\\IAlarmeRssiService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IAlarmeRssiService.cs",
+              "RelativeToolTip": "Services\\IAlarmeRssiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:31:53.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DummyAlarmeService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyAlarmeService.cs",
+              "RelativeDocumentMoniker": "Services\\DummyAlarmeService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DummyAlarmeService.cs",
+              "RelativeToolTip": "Services\\DummyAlarmeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T14:45:39.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:13:24.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\iOS\\Program.cs",
+              "RelativeDocumentMoniker": "Platforms\\iOS\\Program.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\iOS\\Program.cs",
+              "RelativeToolTip": "Platforms\\iOS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:05:29.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:45:30.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AlarmeService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\iOS\\AlarmeService.cs",
+              "RelativeDocumentMoniker": "Platforms\\iOS\\AlarmeService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Platforms\\iOS\\AlarmeService.cs",
+              "RelativeToolTip": "Platforms\\iOS\\AlarmeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:33:22.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DispositivosListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosListPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\DispositivosListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosListPage.xaml.cs",
+              "RelativeToolTip": "Pages\\DispositivosListPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:35:59.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "DocumentMoniker": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "ToolTip": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "ViewState": "AgIAAOgBAAAAAAAAAAAqwOwBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-15T19:24:24.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ConexoesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\ConexoesPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ConexoesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\ConexoesPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ConexoesPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:38:53.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "EventoConexaoModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\EventoConexaoModel.cs",
+              "RelativeDocumentMoniker": "Models\\EventoConexaoModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\EventoConexaoModel.cs",
+              "RelativeToolTip": "Models\\EventoConexaoModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:53:53.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAASwEoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:52:07.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "DialogService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DialogService.cs",
+              "RelativeDocumentMoniker": "Services\\DialogService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DialogService.cs",
+              "RelativeToolTip": "Services\\DialogService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T19:46:26.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IDialogService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IDialogService.cs",
+              "RelativeDocumentMoniker": "Services\\IDialogService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\IDialogService.cs",
+              "RelativeToolTip": "Services\\IDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T19:45:58.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ExceptionHelpers.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\AppData\\Local\\Temp\\.vsdbgsrc\\608bf67df42a26cc78d0204872ea0ae96e8ee7eb39f563b6157ecb20b550abda\\ExceptionHelpers.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\608bf67df42a26cc78d0204872ea0ae96e8ee7eb39f563b6157ecb20b550abda\\ExceptionHelpers.cs",
+              "ToolTip": "C:\\Users\\FDAC\\AppData\\Local\\Temp\\.vsdbgsrc\\608bf67df42a26cc78d0204872ea0ae96e8ee7eb39f563b6157ecb20b550abda\\ExceptionHelpers.cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\608bf67df42a26cc78d0204872ea0ae96e8ee7eb39f563b6157ecb20b550abda\\ExceptionHelpers.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwIQAAAABAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T19:09:22.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "DispositivoStateService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DispositivoStateService.cs",
+              "RelativeDocumentMoniker": "Services\\DispositivoStateService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DispositivoStateService.cs",
+              "RelativeToolTip": "Services\\DispositivoStateService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:25:11.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:16:00.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\UserResponse.cs",
+              "RelativeDocumentMoniker": "Models\\UserResponse.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\UserResponse.cs",
+              "RelativeToolTip": "Models\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:15:46.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:15:24.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Xamarin.Android.Common.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Common.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Common.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Common.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Common.targets",
+              "ViewState": "AgIAABAKAAAAAAAAAAAgwB8KAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-14T23:01:10.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "global.json",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\global.json",
+              "RelativeDocumentMoniker": "global.json",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\global.json",
+              "RelativeToolTip": "global.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T15:39:29.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "DeviceService.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DeviceService.cs",
+              "RelativeDocumentMoniker": "Services\\DeviceService.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Services\\DeviceService.cs",
+              "RelativeToolTip": "Services\\DeviceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T23:22:47.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "BluetoothPermissions.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Permissions\\BluetoothPermissions.cs",
+              "RelativeDocumentMoniker": "Permissions\\BluetoothPermissions.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Permissions\\BluetoothPermissions.cs",
+              "RelativeToolTip": "Permissions\\BluetoothPermissions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T00:21:39.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "BlePermissions.cs",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Permissions\\BlePermissions.cs",
+              "RelativeDocumentMoniker": "Permissions\\BlePermissions.cs",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Permissions\\BlePermissions.cs",
+              "RelativeToolTip": "Permissions\\BlePermissions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T21:53:16.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T18:09:18.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Xamarin.Android.Resource.Designer.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Resource.Designer.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Resource.Designer.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Resource.Designer.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.154\\tools\\Xamarin.Android.Resource.Designer.targets",
+              "ViewState": "AgIAADQAAAAAAAAAAAApwEAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-14T22:21:26.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "Pages\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:45:15.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "DispositivosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\DispositivosPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\DispositivosPage.xaml",
+              "RelativeToolTip": "Pages\\DispositivosPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:44:39.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "CartaoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CartaoPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\CartaoPage.xaml",
+              "RelativeToolTip": "Pages\\CartaoPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:44:36.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Pages\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:41:27.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\FDAC\\Desktop\\Lostandfound\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T16:41:18.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Microsoft.Maui.Controls.targets",
+              "DocumentMoniker": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "ToolTip": "C:\\Users\\FDAC\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "ViewState": "AgIAAJEAAAAAAAAAAAApwJ4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-13T16:15:21.894Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 28,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:Lostandfound.ViewModels"
+             x:Class="Lostandfound.Pages.DispositivosListPage"
+             Title="Procurar Dispositivos"
+             BackgroundColor="#0F172A"
+             NavigationPage.HasBackButton="True">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <Button Text="🔍 PROCURAR DISPOSITIVOS" 
+                Command="{Binding ScanCommand}"
+                IsEnabled="{Binding CanScan}"
+                Margin="10"
+                Background="{StaticResource NeonBlueGradient}"
+                TextColor="White"
+                BorderColor="#00D4FF"
+                BorderWidth="2"
+                CornerRadius="25"/>
+
+        <Label Grid.Row="1" 
+               Text="Dispositivos encontrados com LF_"
+               FontAttributes="Bold"
+               TextColor="#00D4FF"
+               Margin="10,0,10,5"
+               IsVisible="{Binding DispositivosEncontrados.Count, Converter={StaticResource GreaterThanZero}}"/>
+
+        <CollectionView Grid.Row="2" 
+                        ItemsSource="{Binding DispositivosEncontrados}"
+                        IsVisible="{Binding DispositivosEncontrados.Count, Converter={StaticResource GreaterThanZero}}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10,5" Padding="10" CornerRadius="16" BackgroundColor="#1E293B">
+                        <Grid RowDefinitions="Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+                            <Label Grid.Row="0" Grid.Column="0" 
+                                   Text="{Binding Nome}" 
+                                   FontSize="16" 
+                                   FontAttributes="Bold"
+                                   TextColor="White"/>
+                            <Label Grid.Row="0" Grid.Column="1" 
+                                   Text="{Binding Rssi, StringFormat='{0} dBm'}" 
+                                   FontSize="14" TextColor="#00D4FF"/>
+                            <Label Grid.Row="1" Grid.Column="0" 
+                                   Text="{Binding Estado}" 
+                                   TextColor="#94A3B8"/>
+                            <Label Grid.Row="1" Grid.Column="1" 
+                                   Text="{Binding MacAddress}" 
+                                   FontSize="12" 
+                                   TextColor="#64748B"/>
+                            <Button Grid.Row="2" Grid.ColumnSpan="2" 
+                                    Text="CONECTAR" 
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:DispositivosListViewModel}}, Path=ConnectCommand}"
+                                    CommandParameter="{Binding .}"
+                                    Background="{StaticResource NeonCyanGradient}"
+                                    TextColor="White"
+                                    BorderColor="#00FFD4"
+                                    BorderWidth="2"
+                                    CornerRadius="25"
+                                    Margin="0,5,0,0"
+                                    IsVisible="{Binding Estado, Converter={StaticResource CanConnectConverter}}"/>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <VerticalStackLayout Grid.Row="2" 
+                             HorizontalOptions="Center" 
+                             VerticalOptions="Center"
+                             IsVisible="{Binding DispositivosEncontrados.Count, Converter={StaticResource IsZero}}">
+            <Label Text="Nenhum dispositivo encontrado" 
+                   FontSize="16" 
+                   TextColor="#94A3B8"/>
+            <Label Text="Certifique-se que o Bluetooth está ativo e os dispositivos estão próximos" 
+                   FontSize="14" 
+                   TextColor="#64748B"
+                   HorizontalTextAlignment="Center"/>
+        </VerticalStackLayout>
+
+        <ActivityIndicator Grid.RowSpan="3" 
+                          IsRunning="{Binding IsBusy}" 
+                          IsVisible="{Binding IsBusy}"
+                          HorizontalOptions="Center" 
+                          VerticalOptions="Center"
+                          Color="#00D4FF"/>
+
+    </Grid>
+</ContentPage>

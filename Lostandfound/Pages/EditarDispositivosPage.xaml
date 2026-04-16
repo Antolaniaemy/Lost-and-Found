@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:Lostandfound.Models"
+             x:Class="Lostandfound.Pages.EditarDispositivosPage"
+             Title="Gerir Dispositivos"
+             BackgroundColor="#0F172A"
+             NavigationPage.HasBackButton="True">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,*">
+
+        <!-- Botões na parte superior -->
+        <Button Grid.Row="0"
+                Text="🔄 Atualizar Lista" 
+                Command="{Binding RefreshCommand}"
+                Margin="10"
+                Background="{StaticResource NeonBlueGradient}"
+                TextColor="White"
+                BorderColor="#00D4FF"
+                BorderWidth="2"
+                CornerRadius="25"/>
+
+        <Button Grid.Row="1"
+                Text="🔇 Parar Alarme"
+                Command="{Binding PararAlarmeCommand}"
+                Margin="10"
+                Background="{StaticResource DangerGradient}"
+                TextColor="White"
+                BorderColor="#F43F5E"
+                BorderWidth="2"
+                CornerRadius="25"/>
+
+        <!-- Botão Deixar em Casa (visível quando NÃO está pausado) -->
+        <Button Grid.Row="2"
+                Text="🏠 DEIXAR EM CASA"
+                Command="{Binding PausarMonitoramentoCommand}"
+                Margin="10"
+                Background="{StaticResource WarningGradient}"
+                TextColor="White"
+                BorderColor="#F59E0B"
+                BorderWidth="2"
+                CornerRadius="25"
+                IsVisible="{Binding MonitoramentoPausado, Converter={StaticResource InvertedBool}}"/>
+
+        <!-- Botão Retomar Monitoramento (visível quando está pausado) -->
+        <Button Grid.Row="2"
+                Text="▶️ RETOMAR MONITORAMENTO"
+                Command="{Binding RetomarMonitoramentoCommand}"
+                Margin="10"
+                Background="{StaticResource SuccessGradient}"
+                TextColor="White"
+                BorderColor="#10B981"
+                BorderWidth="2"
+                CornerRadius="25"
+                IsVisible="{Binding MonitoramentoPausado}"/>
+
+        <!-- Indicador de status -->
+        <Label Grid.Row="3" 
+               Text="{Binding MonitoramentoPausado, Converter={StaticResource BoolToString}, ConverterParameter='🔴 MONITORAMENTO PAUSADO|🟢 MONITORAMENTO ATIVO'}"
+               HorizontalOptions="Center"
+               Margin="10"
+               FontSize="12"
+               TextColor="{Binding MonitoramentoPausado, Converter={StaticResource BoolToColor}, ConverterParameter='#F59E0B,#10B981'}"
+               FontAttributes="Bold"/>
+
+        <!-- Lista de dispositivos -->
+        <CollectionView Grid.Row="4" 
+                        ItemsSource="{Binding Dispositivos}"
+                        EmptyView="Nenhum dispositivo pareado">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:DispositivoPareadoModel">
+                    <SwipeView>
+                        <SwipeView.RightItems>
+                            <SwipeItem Text="Remover" 
+                                      BackgroundColor="#F43F5E"
+                                      Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RemoverCommand}"
+                                      CommandParameter="{Binding .}"/>
+                        </SwipeView.RightItems>
+
+                        <Frame Margin="10,5" Padding="10" CornerRadius="16"
+                               BackgroundColor="{Binding CorEstado, StringFormat='{0}20'}">
+                            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+                                <!-- Nome -->
+                                <Label Grid.Row="0" Grid.Column="0" 
+                                       Text="{Binding Nome}" 
+                                       FontSize="16" FontAttributes="Bold"
+                                       TextColor="White"/>
+                                <!-- RSSI -->
+                                <Label Grid.Row="0" Grid.Column="1" 
+                                       Text="{Binding Rssi, StringFormat='{0} dBm'}" 
+                                       FontSize="14" TextColor="#00D4FF"/>
+                                <!-- MAC -->
+                                <Label Grid.Row="1" Grid.ColumnSpan="2" 
+                                       Text="{Binding MacAddress}" 
+                                       FontSize="12" TextColor="#94A3B8"/>
+                                <!-- TIPO -->
+                                <Label Grid.Row="2" Grid.ColumnSpan="2" 
+                                       Text="{Binding Tipo, StringFormat='🏷️ {0}'}" 
+                                       FontSize="12" TextColor="#00FFD4"
+                                       FontAttributes="Bold"/>
+                                <!-- Estado -->
+                                <Label Grid.Row="3" Grid.Column="0" 
+                                       Text="{Binding Estado}" 
+                                       TextColor="{Binding CorEstado}"
+                                       FontSize="14" FontAttributes="Bold"/>
+                                <!-- Tempo -->
+                                <Label Grid.Row="3" Grid.Column="1" 
+                                       Text="{Binding TempoConexao}" 
+                                       FontSize="12" TextColor="#94A3B8"
+                                       HorizontalOptions="End"/>
+                                <!-- Botão Remover -->
+                                <Button Grid.Row="4" Grid.ColumnSpan="2" 
+                                        Text="Remover" 
+                                        Background="{StaticResource DangerGradient}"
+                                        TextColor="White"
+                                        BorderColor="#F43F5E"
+                                        BorderWidth="1"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RemoverCommand}"
+                                        CommandParameter="{Binding .}"
+                                        Margin="0,5,0,0"
+                                        CornerRadius="20"/>
+                            </Grid>
+                        </Frame>
+                    </SwipeView>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <ActivityIndicator Grid.RowSpan="5" 
+                           IsRunning="{Binding IsBusy}" 
+                           IsVisible="{Binding IsBusy}"
+                           HorizontalOptions="Center" VerticalOptions="Center"
+                           Color="#00D4FF"/>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,110 @@
+is_global = true
+build_property.TargetFramework = net8.0-windows10.0.19041.0
+build_property.TargetPlatformMinVersion = 10.0.17763.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Lostandfound
+build_property.ProjectDir = C:\Users\FDAC\Desktop\Lostandfound\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTAotOptimizerEnabled = true
+build_property.CsWinRTAotExportsEnabled = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptIn = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptOut = 
+build_property.CsWinRTCcwLookupTableGeneratorEnabled = true
+build_property.CsWinRTMergeReferencedActivationFactories = 
+build_property.CsWinRTAotWarningLevel = 
+
+[C:/Users/FDAC/Desktop/Lostandfound/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/CartaoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.CartaoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\CartaoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\CartaoPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/ConexoesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.ConexoesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ConexoesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ConexoesPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/DispositivosListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.DispositivosListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\DispositivosListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\DispositivosListPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/DispositivosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.DispositivosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\DispositivosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\DispositivosPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/DocumentosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.DocumentosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\DocumentosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\DocumentosPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/EditarDispositivosPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.EditarDispositivosPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\EditarDispositivosPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\EditarDispositivosPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/HomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.HomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\HomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\HomePage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/LocalizarPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.LocalizarPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\LocalizarPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\LocalizarPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\LoginPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Pages/RegisterPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Pages.RegisterPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\RegisterPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\RegisterPage.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/FDAC/Desktop/Lostandfound/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lostandfound.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
